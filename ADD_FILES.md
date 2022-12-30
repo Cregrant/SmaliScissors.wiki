@@ -3,7 +3,7 @@
 Add files to a project folder.
 
 - NAME: the name of the rule.  
-- SOURCE: the name of the file inside the archive to be copied to the project.  
+- SOURCE: the name of a file inside the patch to be copied to the project.  
 - EXTRACT: true if SOURCE is a .zip archive that should be extracted
 - TARGET: target path inside the project.
 
