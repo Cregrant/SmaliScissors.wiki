@@ -5,6 +5,7 @@
 **Patches**
 
 - [What is a patch?](https://github.com/Cregrant/SmaliScissors/wiki/Patch)
+- [ADD_FILES](https://github.com/Cregrant/SmaliScissors/wiki/ADD_FILES)
 - [REMOVE_FILES](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_FILES)
 - [REMOVE_CODE](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_CODE)
 - [MATCH_REPLACE](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_REPLACE)
