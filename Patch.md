@@ -1,0 +1,1 @@
+Patch is a zip archive that contains patch.txt core, and other required resources.
