@@ -1,6 +1,6 @@
 ## [REMOVE_FILES]
 
-Delete files or folders from the project.
+Delete files or folders from a project.
 
 - NAME: the name of the rule.  
 - TARGET: target paths inside the project to be deleted.  
