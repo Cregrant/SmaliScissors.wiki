@@ -1,6 +1,6 @@
 ## [ADD_FILES]
 
-Add files to the project folder.
+Add files to a project folder.
 
 - NAME: the name of the rule.  
 - SOURCE: the name of the file inside the archive to be copied to the project.  
