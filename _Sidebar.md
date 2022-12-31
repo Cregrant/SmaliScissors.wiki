@@ -5,7 +5,7 @@
 
 **Base**
 
-- [Home](https://github.com/Cregrant/SmaliScissors/wiki)
+- [Home](https://github.com/Cregrant/SmaliScissors/wiki/Home-ru-Ru)
 
 **Patches**
 
