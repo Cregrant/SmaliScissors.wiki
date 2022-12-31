@@ -1,9 +1,9 @@
-| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/Cregrant/SmaliScissors/wiki) | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/Cregrant/SmaliScissors/wiki-ru-Ru) |
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/Cregrant/SmaliScissors/wiki/Home) | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/Cregrant/SmaliScissors/wiki/Home-ru-Ru) |
 | --- | --- |
 
 ***
 
-**Wiki**
+**Base**
 
 - [Home](https://github.com/Cregrant/SmaliScissors/wiki)
 
