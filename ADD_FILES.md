@@ -1,13 +1,13 @@
-## [ADD_FILES]
+# [ADD_FILES]
 
 Add files to a project folder.
 
-- NAME: the name of the rule.  
-- SOURCE: the name of a file inside the patch to be copied to the project.  
+- NAME: the name of the rule (optional)  
+- SOURCE: the path to a file that will be copied to the project.  
 - EXTRACT: true if SOURCE is a .zip archive that should be extracted
 - TARGET: target path inside the project.
 
-### Examples
+## Examples
 
 **Extract _some.zip_ archive inside the res folder:**  
 
