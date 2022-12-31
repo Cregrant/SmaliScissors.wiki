@@ -9,35 +9,35 @@ This rule will allow you to stepwise apply the five rules, identify the problem 
 
 ## Examples
 
-[REMOVE_CODE_ACTION]
-ACTION:
-APPLY 1
-[/REMOVE_CODE_ACTION]
+[REMOVE_CODE_ACTION]  
+ACTION:  
+APPLY 1  
+[/REMOVE_CODE_ACTION]  
 
-[REMOVE_CODE_ACTION]
-ACTION:
-SKIP 4
-[/REMOVE_CODE_ACTION]
+[REMOVE_CODE_ACTION]  
+ACTION:  
+SKIP 4  
+[/REMOVE_CODE_ACTION]  
 
 
-Clear pending actions:
-[REMOVE_CODE_ACTION]
-ACTION:
-APPLY 0
-[/REMOVE_CODE_ACTION]
+**Clear pending actions:**  
+[REMOVE_CODE_ACTION]  
+ACTION:  
+APPLY 0  
+[/REMOVE_CODE_ACTION]  
 
 **Find problem lines**  
 
-Step 1: Run APPLY 1, then your REMOVE_CODE patch. Only one line found by REMOVE_CODE will be removed.
-Step 2: Compile and run your project. If the app is working normally, then go to step one.
-Step 3: In case of a runtime error, disassemble your project again to restore it to a functional state.
-Run APPLY as many times as the number of previously successfully removed lines, run your REMOVE_CODE patch.
-Run SKIP 1 to skip a line that will break your app. Run the REMOVE_CODE patch again. Go to step 1 to continue to search for errors.
+Step 1: Run APPLY 1, then your REMOVE_CODE patch. Only one line found by REMOVE_CODE will be removed.  
+Step 2: Compile and run your project. If the app is working normally, then go to step one.  
+Step 3: In case of a runtime error, disassemble your project again to restore it to a functional state.  
+Run APPLY as many times as the number of previously successfully removed lines, run your REMOVE_CODE patch.  
+Run SKIP 1 to skip a line that will break your app. Run the REMOVE_CODE patch again. Go to step 1 to continue to search for errors.  
 
-**Apply 1, 2, 3, 5 lines found in a REMOVE_CODE rule**
+**Apply 1, 2, 3, 5 lines found in a REMOVE_CODE rule**  
 
-Run APPLY 3 or APPLY 1 three times
-Run the REMOVE_CODE rule
-Run SKIP 1
-Run the REMOVE_CODE rule
-Run APPLY 2 or APPLY 1 twice
+Run APPLY 3 or APPLY 1 three times  
+Run the REMOVE_CODE rule  
+Run SKIP 1  
+Run the REMOVE_CODE rule  
+Run APPLY 2 or APPLY 1 twice  
