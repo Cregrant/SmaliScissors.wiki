@@ -3,20 +3,20 @@
 
 ***
 
-**Base**
+## Base
 
-- [Home](https://github.com/Cregrant/SmaliScissors/wiki/Home-ru-Ru)
+- **[Home](https://github.com/Cregrant/SmaliScissors/wiki/Home-ru-Ru)**
 
-**Patches**
+## Patches
 
-- [What is a patch?](https://github.com/Cregrant/SmaliScissors/wiki/Patch)
-- [ADD_FILES](https://github.com/Cregrant/SmaliScissors/wiki/ADD_FILES)
-- [REMOVE_FILES](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_FILES)
-- [REMOVE_CODE](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_CODE)
-- [MATCH_REPLACE](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_REPLACE)
-- [MATCH_ASSIGN](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_ASSIGN)
-- [MATCH_GOTO](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_GOTO)
-- [GOTO](https://github.com/Cregrant/SmaliScissors/wiki/GOTO)
-- [MERGE](https://github.com/Cregrant/SmaliScissors/wiki/MERGE)
-- [EXECUTE_DEX](https://github.com/Cregrant/SmaliScissors/wiki/EXECUTE_DEX)
-- [DUMMY](https://github.com/Cregrant/SmaliScissors/wiki/DUMMY)
+- **[What is a patch?](https://github.com/Cregrant/SmaliScissors/wiki/Patch)**
+- **[ADD_FILES](https://github.com/Cregrant/SmaliScissors/wiki/ADD_FILES)**
+- **[REMOVE_FILES](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_FILES)**
+- **[REMOVE_CODE](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_CODE)**
+- **[MATCH_REPLACE](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_REPLACE)**
+- **[MATCH_ASSIGN](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_ASSIGN)**
+- **[MATCH_GOTO](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_GOTO)**
+- **[GOTO](https://github.com/Cregrant/SmaliScissors/wiki/GOTO)**
+- **[MERGE](https://github.com/Cregrant/SmaliScissors/wiki/MERGE)**
+- **[EXECUTE_DEX](https://github.com/Cregrant/SmaliScissors/wiki/EXECUTE_DEX)**
+- **[DUMMY](https://github.com/Cregrant/SmaliScissors/wiki/DUMMY)**
