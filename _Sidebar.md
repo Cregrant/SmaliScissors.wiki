@@ -13,6 +13,7 @@
 - **[ADD_FILES](https://github.com/Cregrant/SmaliScissors/wiki/ADD_FILES)**
 - **[REMOVE_FILES](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_FILES)**
 - **[REMOVE_CODE](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_CODE)**
+- **[REMOVE_CODE_ACTION](https://github.com/Cregrant/SmaliScissors/wiki/REMOVE_CODE_ACTION)**
 - **[MATCH_REPLACE](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_REPLACE)**
 - **[MATCH_ASSIGN](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_ASSIGN)**
 - **[MATCH_GOTO](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_GOTO)**
