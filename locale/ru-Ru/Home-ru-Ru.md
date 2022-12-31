@@ -1,1 +1,1 @@
-Welcome to the SmaliScissors wiki!
+Добро пожаловать в справочник по SmaliScissors!
