@@ -1,16 +1,16 @@
-## [REMOVE_FILES]
+# [REMOVE_FILES]
 
 Delete files or folders from a project.
 
 - NAME: the name of the rule.  
 - TARGET: target paths inside the project to be deleted.  
 
-### Examples
+## Examples
 
-**Delete the mp3 file from the res folder and some unused libs:**  
+**Delete a localization file from the res folder and some unused libs:**  
 
 [REMOVE_FILES]  
 TARGET:  
-res/raw/file.mp3  
+res/values-tr  
 lib/armeabi-v7a  
 [/REMOVE_FILES]
