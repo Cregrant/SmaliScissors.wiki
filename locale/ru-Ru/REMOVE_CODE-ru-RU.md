@@ -8,9 +8,9 @@
 
 ## Примеры
 
-com/adjust/a.smali - это путь к a.smali внутри папки com/adjust/ 
-com/adjust - это путь к adjust.smali внутри папки com/ 
-com/adjust/ - это папка adjust/ внутри другой папки com/ 
+com/adjust/a.smali - это путь к a.smali внутри папки com/adjust/  
+com/adjust - это путь к adjust.smali внутри папки com/  
+com/adjust/ - это папка adjust/ внутри другой папки com/  
 _В будущем этот формат может быть изменен._
 
 **Удалить немного аналитики из проекта:**  
