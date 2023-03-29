@@ -21,6 +21,7 @@ SKIP 4
 
 
 **Очистить незавершенные действия:**  
+
 [REMOVE_CODE_ACTION]  
 ACTION:  
 APPLY 0  
