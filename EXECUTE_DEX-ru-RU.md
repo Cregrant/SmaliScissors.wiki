@@ -25,7 +25,7 @@ javac -source 1.7 -target 1.7 Main.java
 
 dx --dex --output=script.dex Main.class
 ```
-Где найти `dx`? Я нашёл его в виде `.jar` файла в проекте JADX, поэтому моя команда для сборки начинается с `java -jar C:\blahblah\dx-1.16.jar`, а не с `dx`
+Где найти `dx`? Я нашёл его в виде `.jar` файла в проекте JADX, поэтому моя команда для сборки начинается с `java -jar dx-1.16.jar`, а не с `dx`
 
 
 ## Примеры
