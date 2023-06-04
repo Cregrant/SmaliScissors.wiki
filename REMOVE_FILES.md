@@ -7,10 +7,10 @@ Delete files or folders from a project.
 
 ## Examples
 
-**Delete a localization file from the res folder and some unused libs:**  
+**Delete a file from the `res` folder and some unused libs:**  
 
 [REMOVE_FILES]  
 TARGET:  
-res/values-tr  
+res/raw/file.mp3   
 lib/armeabi-v7a  
 [/REMOVE_FILES]
