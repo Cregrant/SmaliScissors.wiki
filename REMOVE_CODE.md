@@ -1,16 +1,17 @@
 # [REMOVE_CODE]
 
-Delete files or folders from the smali directories. This is a new type of patch that does not exist in ApkEditor.  
-Obviously, you can't just delete something inside smali directories using the other REMOVE_FILES rule, or this action will make your app crash. REMOVE_CODE is the core feature for which SmaliScissors was created.  
+Delete files or folders from the `smali` directories. This is a new type of rule that does **not** exist in ApkEditor.  
 
 - NAME: the name of the rule (optional)  
 - TARGET: target path inside the smali folders to be deleted.  
 
+Common deletion is not sufficient for code files. If you are deleting the entire `smali/com/blah/` folder, you should carefully remove all `Lcom/blah/` references from all `.smali` files. This rule tries to remove all of these references automatically. `REMOVE_CODE` is the reason why **SmaliScissors** was created.
+
 ## Examples
 
-com/adjust/a.smali - is a a.smali file inside com/adjust/ folder  
-com/adjust - is a adjust.smali file inside com/ folder  
-com/adjust/ - is a adjust/ folder inside com/ folder  
+`com/test/a.smali` - is an `a.smali` file inside `com/test/` folder  
+`com/test` - is a `test.smali` file inside `com/` folder  
+`com/test/` - is a `test/` folder inside `com/` folder  
 _This format can be changed in the future._
 
 **Remove some analytics from a project:**  
