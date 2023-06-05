@@ -1,0 +1,28 @@
+# Шаблон поиска
+Если путь к файлу точно не известен, то можно использовать шаблон поиска. Поддерживаемые символы:
+* `*` - ноль или любое количество любых символов (включая знак пути `/`)
+* `?` - один любой символ (включая знак пути `/`)
+
+## Примеры
+
+`smali*/*.smali` или `smali*.smali`  
+✔️smali/abc.smali  
+✔️smali/a/b/c/d/e/f.smali  
+✔️smali_classes2/abc.smali  
+❌smali/abc.zip  
+❌lib/x86/lib.so
+
+`smali*/com/example/SomeClass*.smali`  
+✔️smali/com/example/SomeClass.smali  
+✔️smali/com/example/SomeClass/ab/WrongClass.smali  
+✔️smali_classes2/com/example/SomeClass.smali  
+✔️smali_classes2/com/example/SomeClass$InnerClass.smali  
+❌smali/abc.smali 
+
+`smali/???.smali`  
+✔️smali/abc.smali  
+✔️smali/a/b.smali  
+❌smali_classes2/abc.smali  
+❌smali/ab.smali  
+❌smali/abc.jpeg 
+
