@@ -25,4 +25,4 @@
 # Misc
 
 - **[Static replacements](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements)**
-- **[Glob](https://github.com/Cregrant/SmaliScissors/wiki/Glob)**
+- **[Glob](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern)**
