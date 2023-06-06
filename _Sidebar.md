@@ -21,3 +21,8 @@
 - **[MERGE](https://github.com/Cregrant/SmaliScissors/wiki/MERGE)**
 - **[EXECUTE_DEX](https://github.com/Cregrant/SmaliScissors/wiki/EXECUTE_DEX)**
 - **[DUMMY](https://github.com/Cregrant/SmaliScissors/wiki/DUMMY)**
+
+# Misc
+
+- **[Static replacements](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements)**
+- **[Glob](https://github.com/Cregrant/SmaliScissors/wiki/Glob)**
