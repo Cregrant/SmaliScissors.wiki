@@ -1,5 +1,5 @@
 | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/Cregrant/SmaliScissors/wiki/Home) | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/Cregrant/SmaliScissors/wiki/Home-ru-Ru) |
-| --- | --- |
+|---------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ***
 
@@ -21,3 +21,8 @@
 - **[MERGE](https://github.com/Cregrant/SmaliScissors/wiki/MERGE-ru-RU)**
 - **[EXECUTE_DEX](https://github.com/Cregrant/SmaliScissors/wiki/EXECUTE_DEX-ru-RU)**
 - **[DUMMY](https://github.com/Cregrant/SmaliScissors/wiki/DUMMY-ru-RU)**
+
+# Прочее
+
+- **[Постоянные замены](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements-ru-RU)**
+- **[Шаблон поиска](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern-ru-RU)**
