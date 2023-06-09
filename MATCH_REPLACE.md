@@ -5,8 +5,8 @@ Allows you to edit text files in your project, such as `.smali` and `.xml`.
 - NAME: the name of the rule (optional)  
 - TARGET: the path to the text file you want to change. Supports [Glob pattern](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern) and [Static replacements](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements)
 - MATCH: the text to be searched in the file
-- REGEX: `true` if the text in the `MATCH` field is a regular expression, `false` otherwise.
-- REPLACE: the result found in the file will be replaced by this text. If empty, the found result will be deleted. Supports expressions like `${GROUP0}`, `${GROUP1}` etc.
+- REGEX: `true` if the text in the `MATCH` field is a regular expression, `false` otherwise
+- REPLACE: the result found in the file will be replaced by this text. If empty, the found result will be deleted. Supports expressions like `${GROUP0}`, `${GROUP1}` etc
 
 ## Examples
 
