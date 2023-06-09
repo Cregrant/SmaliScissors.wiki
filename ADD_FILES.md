@@ -9,8 +9,8 @@ Add files to a project folder. Any existing files will be overwritten.
 
 ## Examples
 
-**Extract `some.zip` archive inside the `res` folder:**  
-
+**Extract the `some.zip` archive inside the `res` folder:**  
+```
 [ADD_FILES]  
 TARGET:  
 res  
@@ -19,10 +19,10 @@ true
 SOURCE:  
 some.zip  
 [/ADD_FILES]  
+```
 
-
-**Copy `some.mp3` file inside the `res` folder:**  
-
+**Copy the `some.mp3` file inside the `res` folder:**  
+```
 [ADD_FILES]  
 TARGET:  
 res  
@@ -31,3 +31,4 @@ false
 SOURCE:  
 some.mp3  
 [/ADD_FILES]
+```
