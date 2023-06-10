@@ -4,8 +4,8 @@
 
 This rule merges the specified resources with your project. All identical IDs will be automatically renamed to avoid conflicts.  
 
-- NAME: name of the rule (optional)  
-- SOURCE: path to `.zip` archive with resources to merge. The archive must contain `res/values/public. xml`.
+- NAME: the name of the rule (optional)  
+- SOURCE: the path to `.zip` archive with resources to merge. The archive must contain `res/values/public. xml`.
 
 ## Examples
 
