@@ -3,7 +3,7 @@
 Tries to find the specified text in the files and, if successful, jumps to the rule with the specified name.
 
 - NAME: the name of the rule (optional)  
-- TARGET: the path to the text file to search. Supports [Glob pattern](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern) and [Static replacements](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements)
+- TARGET: the path to the text file to search. Supports [Variables](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_ASSIGN), [Glob pattern](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern) and [Static replacements](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements)
 - MATCH: the text to be searched in the file
 - REGEX: `true` if the text in the `MATCH` field is a regular expression, `false` otherwise  
 - GOTO: the name of a rule from which the patch will continue to run
