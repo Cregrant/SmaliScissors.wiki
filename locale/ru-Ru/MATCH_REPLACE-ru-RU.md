@@ -3,7 +3,7 @@
 Позволяет редактировать текстовые файлы в вашем проекте, например `.smali` и `.xml`.
 
 - NAME: имя правила (необязательно)  
-- TARGET: путь к изменяемому текстовому файлу. Поддерживает [Шаблон поиска](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern-ru-RU) и [Постоянные замены](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements-ru-RU)
+- TARGET: путь к изменяемому текстовому файлу. Поддерживает [Переменные](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_ASSIGN-ru-RU), [Шаблон поиска](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern-ru-RU) и [Постоянные замены](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements-ru-RU)
 - MATCH: текст, который будет искаться в файле
 - REGEX: `true` если текст в поле `MATCH` это регулярное выражение. Иначе `false`
 - REPLACE: найденный в файле результат будет заменён этим текстом. Если пусто, то найденный результат будет удалён. Поддерживаются выражения формата `${GROUP0}`, `${GROUP1}` и т.д.
