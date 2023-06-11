@@ -3,7 +3,7 @@
 Пробует найти заданный текст в файлах и, в случае успеха, переходит к правилу с указанным именем. 
 
 - NAME: имя правила (необязательно)  
-- TARGET: путь к файлам для поиска в них. Поддерживает [Шаблон поиска](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern-ru-RU) и [Постоянные замены](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements-ru-RU)
+- TARGET: путь к файлам для поиска в них. Поддерживает [Переменные](https://github.com/Cregrant/SmaliScissors/wiki/MATCH_ASSIGN-ru-RU), [Шаблон поиска](https://github.com/Cregrant/SmaliScissors/wiki/Glob_pattern-ru-RU) и [Постоянные замены](https://github.com/Cregrant/SmaliScissors/wiki/Static_replacements-ru-RU)
 - MATCH: текст, который будет искаться в файле
 - REGEX: `true` если текст в поле `MATCH` это регулярное выражение. Иначе `false`
 - GOTO: имя правила, с которого продолжится исполнение патча
