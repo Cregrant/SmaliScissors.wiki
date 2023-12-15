@@ -6,6 +6,7 @@
 ## Base
 
 - **[Home](https://github.com/Cregrant/SmaliScissors/wiki/Home)**
+- **[Example_lib_usage](https://github.com/Cregrant/SmaliScissors/wiki/Example_lib_usage)**
 
 ## Patches
 

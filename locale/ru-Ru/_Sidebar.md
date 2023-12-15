@@ -6,6 +6,7 @@
 ## Основное
 
 - **[Главная](https://github.com/Cregrant/SmaliScissors/wiki/Home-ru-RU)**
+- **[Пример использования библиотеки](https://github.com/Cregrant/SmaliScissors/wiki/Example_lib_usage)**
 
 ## Патчи
 
