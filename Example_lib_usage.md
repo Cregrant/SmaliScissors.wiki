@@ -15,7 +15,7 @@ allprojects {
 
 dependencies {
     //patcher
-    implementation 'com.github.Cregrant.SmaliScissors:patcher:master-SNAPSHOT'
+    implementation 'com.github.Cregrant.SmaliScissors:patcher:v1.0.1'
 }
 ```
 
@@ -52,3 +52,11 @@ Add the `logback.xml` config to your resources folder
     </logger>
 </configuration>
 ```
+
+## Java
+
+Provide
+- a project path
+- a `PatcherTask` with (patch file or internal smali) path 
+- your `DexExecutor` & `SmaliGenerator`  
+[Example](https://github.com/Cregrant/SmaliScissors/blob/26832a1e56d85eba130dec9c79d65550456c665e/console_launcher/src/main/java/com/github/cregrant/smaliscissors/console/Main.java#L48)
